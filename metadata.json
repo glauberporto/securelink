@@ -1,0 +1,5 @@
+{
+  "name": "SecureLink Checker",
+  "description": "An AI-powered tool to analyze URLs for potential security threats like malware or phishing. Enter a link to get an instant safety assessment and a detailed explanation of any detected risks.",
+  "requestFramePermissions": []
+}
